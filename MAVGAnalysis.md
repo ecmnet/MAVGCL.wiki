@@ -1,4 +1,3 @@
-# MAVGAnalysis
 
 ## In-Flight/PX4Log Analysis for PX4
 
